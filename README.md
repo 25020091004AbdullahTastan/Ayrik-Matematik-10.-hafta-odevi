@@ -1,0 +1,1 @@
+# Ayrik-Matematik-10.-hafta-odevi
